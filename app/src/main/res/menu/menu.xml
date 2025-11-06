@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/person"
+        android:title="Связь"
+        android:icon="@drawable/person"/>
+    <item
+        android:id="@+id/test"
+        android:title="Тест"
+        android:icon="@drawable/baseline_check_24"/>
+    <item
+        android:id="@+id/bell"
+        android:title="Уведо"
+        android:icon="@drawable/bell"/>
+</menu>
